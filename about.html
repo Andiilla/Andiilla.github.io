@@ -1,406 +1,1173 @@
+
 <!DOCTYPE html>
 <html lang="en">
- <head>
-  <meta charset="utf-8"/>
-  <meta content="width=device-width,initial-scale=1" name="viewport"/>
-  <title>
-   About | Andi Illa Erviani Nensi
-  </title>
-  <meta content="About — Andi Illa Erviani Nensi, applied statistics, data science and research." name="description"/>
-  <meta content="About | Andi Illa" property="og:title"/>
-  <meta content="website" property="og:type"/>
-  <meta content="#0d766e" name="theme-color"/>
-  <link href="assets/css/portfolio-v3.css" rel="stylesheet"/>
-  <script defer="" src="assets/js/portfolio-v3.js">
-  </script>
- </head>
- <body>
-  <a class="skip" href="#main">
-   Skip to content
-  </a>
-  <!-- HEADER / NAVIGATION -->
-  <header>
-   <div class="navwrap">
-    <a class="brand" href="index.html">
-     <span class="mark">
-      <i>
-      </i>
-      <i>
-      </i>
-      <i>
-      </i>
-     </span>
-     Andi I.
-     <small>
-      Data Analyst &amp; Data Scientist
-     </small>
+
+<head>
+
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+
+    <title>About | Andi Illa Erviani Nensi</title>
+
+    <meta name="description"
+          content="About — Andi Illa Erviani Nensi, applied statistics, data science and research."/>
+
+    <meta property="og:title" content="About | Andi Illa"/>
+    <meta property="og:type" content="website"/>
+    <meta name="theme-color" content="#0d766e"/>
+
+    <!-- MAIN CSS AND JAVASCRIPT -->
+
+    <link rel="stylesheet" href="assets/css/portfolio-v3.css"/>
+    <script defer src="assets/js/portfolio-v3.js"></script>
+
+
+    <!-- ABOUT PAGE CUSTOM CSS -->
+
+    <style>
+
+        /* ==============================================
+           ABOUT PAGE — MAIN LAYOUT
+           ============================================== */
+
+        .page-about .about-layout {
+            display: flex;
+            flex-direction: column;
+            align-items: stretch;
+            gap: 32px;
+            width: 100%;
+        }
+
+        .page-about .about-left,
+        .page-about .about-bottom {
+            width: 100%;
+            min-width: 0;
+        }
+
+
+        /* ==============================================
+           PROFILE AND BIOGRAPHY
+           ============================================== */
+
+        .page-about .bio-layout {
+            display: grid;
+            grid-template-columns: 280px minmax(0, 1fr);
+            gap: 28px;
+            align-items: start;
+        }
+
+        .page-about .portrait {
+            width: 100%;
+        }
+
+        .page-about .portrait img {
+            display: block;
+            width: 100%;
+            height: auto;
+            border-radius: 18px;
+            object-fit: cover;
+            transition: transform 0.35s ease;
+        }
+
+        .page-about .portrait:hover img {
+            transform: scale(1.03);
+        }
+
+        .page-about .bio-layout .panel {
+            min-width: 0;
+            height: auto;
+        }
+
+
+        /* ==============================================
+           RESEARCH INTERESTS
+           ============================================== */
+
+        .page-about .research-strip {
+            width: 100%;
+            margin-top: 28px;
+            box-sizing: border-box;
+        }
+
+        .page-about .focus-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 16px;
+        }
+
+        .page-about .focus-grid > div {
+            transition:
+                transform 0.3s ease,
+                box-shadow 0.3s ease;
+        }
+
+        .page-about .focus-grid > div:hover {
+            transform: translateY(-4px);
+        }
+
+
+        /* ==============================================
+           BOTTOM CONTENT
+           ============================================== */
+
+        .page-about .about-bottom {
+            display: flex;
+            flex-direction: column;
+            gap: 32px;
+        }
+
+        .page-about .about-bottom > .section {
+            margin: 0;
+        }
+
+
+        /* ==============================================
+           EDUCATION AND EXPERIENCE
+           ============================================== */
+
+        .page-about .education-experience-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 24px;
+            align-items: stretch;
+        }
+
+        .page-about .education-experience-grid > section {
+            display: flex;
+            flex-direction: column;
+            min-width: 0;
+            margin: 0;
+        }
+
+        .page-about .education-experience-grid .panel {
+            flex: 1;
+            padding: 24px;
+            box-sizing: border-box;
+        }
+
+        .page-about .education-experience-grid h2 {
+            margin-bottom: 18px;
+        }
+
+        .page-about .education-item,
+        .page-about .experience-item {
+            margin-bottom: 20px;
+        }
+
+        .page-about .education-item:last-child,
+        .page-about .experience-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .page-about .education-item h3,
+        .page-about .experience-item h3 {
+            margin: 0 0 6px;
+        }
+
+        .page-about .education-item p,
+        .page-about .experience-item p {
+            margin: 0;
+        }
+
+        .page-about .experience-link {
+            display: inline-block;
+            margin-top: 20px;
+            font-weight: 600;
+        }
+
+
+        /* ==============================================
+           TECHNICAL EXPERTISE
+           ============================================== */
+
+        .page-about .expertise-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 20px;
+            align-items: stretch;
+        }
+
+        .page-about .expertise-grid .panel {
+            min-width: 0;
+            height: 100%;
+            padding: 24px;
+            box-sizing: border-box;
+            transition:
+                transform 0.3s ease,
+                box-shadow 0.3s ease;
+        }
+
+        .page-about .expertise-grid .panel:hover {
+            transform: translateY(-5px);
+        }
+
+        .page-about .expertise-grid h3 {
+            margin-top: 14px;
+            margin-bottom: 18px;
+            line-height: 1.4;
+        }
+
+        .page-about .expertise-description {
+            margin-bottom: 24px;
+        }
+
+
+        /* ==============================================
+           EXPERTISE ICONS
+           ============================================== */
+
+        .page-about .expertise-icon {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 52px;
+            height: 52px;
+            border-radius: 14px;
+            background: rgba(13, 118, 110, 0.12);
+            color: #159b91;
+
+            transition:
+                transform 0.3s ease,
+                background 0.3s ease;
+        }
+
+        .page-about .expertise-icon svg {
+            width: 27px;
+            height: 27px;
+            stroke: currentColor;
+            stroke-width: 1.8;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+            fill: none;
+        }
+
+        .page-about .panel:hover .expertise-icon {
+            transform: scale(1.12);
+            background: rgba(13, 118, 110, 0.20);
+        }
+
+        .page-about .expertise-icon:active {
+            transform: scale(0.9);
+        }
+
+
+        /* ==============================================
+           SKILL TAGS
+           ============================================== */
+
+        .page-about .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 9px;
+        }
+
+        .page-about .tags span {
+            transition:
+                transform 0.25s ease,
+                box-shadow 0.25s ease,
+                background 0.25s ease;
+        }
+
+        .page-about .tags span:hover {
+            transform: translateY(-3px) scale(1.04);
+            box-shadow: 0 4px 12px rgba(13, 118, 110, 0.12);
+        }
+
+        .page-about .tags span:active {
+            transform: scale(0.96);
+        }
+
+
+        /* ==============================================
+           TABLET RESPONSIVE
+           ============================================== */
+
+        @media (max-width: 1024px) {
+
+            .page-about .bio-layout {
+                grid-template-columns: 220px minmax(0, 1fr);
+                gap: 22px;
+            }
+
+            .page-about .expertise-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+
+            .page-about .focus-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+
+        }
+
+
+        /* ==============================================
+           MOBILE RESPONSIVE
+           ============================================== */
+
+        @media (max-width: 768px) {
+
+            .page-about .about-layout {
+                gap: 24px;
+            }
+
+            .page-about .bio-layout {
+                grid-template-columns: minmax(0, 1fr);
+            }
+
+            .page-about .portrait {
+                max-width: 280px;
+                margin: 0 auto;
+            }
+
+            .page-about .education-experience-grid {
+                grid-template-columns: minmax(0, 1fr);
+                gap: 20px;
+            }
+
+            .page-about .expertise-grid {
+                grid-template-columns: minmax(0, 1fr);
+                gap: 16px;
+            }
+
+            .page-about .focus-grid {
+                grid-template-columns: minmax(0, 1fr);
+            }
+
+            .page-about .about-bottom {
+                gap: 24px;
+            }
+
+            .page-about .expertise-grid .panel {
+                padding: 20px;
+            }
+
+        }
+
+
+        /* ==============================================
+           ACCESSIBILITY — REDUCED MOTION
+           ============================================== */
+
+        @media (prefers-reduced-motion: reduce) {
+
+            .page-about .portrait img,
+            .page-about .focus-grid > div,
+            .page-about .expertise-grid .panel,
+            .page-about .expertise-icon,
+            .page-about .tags span {
+                transition: none;
+            }
+
+            .page-about .portrait:hover img,
+            .page-about .focus-grid > div:hover,
+            .page-about .expertise-grid .panel:hover,
+            .page-about .panel:hover .expertise-icon,
+            .page-about .expertise-icon:active,
+            .page-about .tags span:hover,
+            .page-about .tags span:active {
+                transform: none;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+    <a class="skip" href="#main">
+        Skip to content
     </a>
-    <button aria-controls="nav" aria-expanded="false" class="menu">
-     Menu
-    </button>
-    <nav aria-label="Main navigation" id="nav">
-     <a href="index.html">
-      Home
-     </a>
-     <a aria-current="page" href="about.html">
-      About
-     </a>
-     <a href="resume.html">
-      Experience
-     </a>
-     <a href="research.html">
-      Research &amp; Publications
-     </a>
-     <a href="portfolio.html">
-      Projects
-     </a>
-     <a href="services.html">
-      Achievements
-     </a>
-     <a href="contact.html">
-      Contact
-     </a>
-    </nav>
-    <button aria-label="Toggle color theme" class="theme" id="theme">
-     ◐
-    </button>
-   </div>
-  </header>
-  <!-- MAIN CONTENT — EDIT PAGE CONTENT HERE -->
-  <main class="wrap page-about" id="main">
-   <div class="about-layout">
-    <div class="about-left">
-     <div class="bio-layout">
-      <div class="portrait">
-       <img alt="Andi Illa Erviani Nensi" class="asset" loading="lazy" src="assets/img/about.jpg"/>
-      </div>
-      <div class="panel">
-       <section class="intro">
-        <div class="eyebrow">
-         Profile
+
+
+    <!-- ==============================================
+         HEADER / NAVIGATION
+         ============================================== -->
+
+    <header>
+
+        <div class="navwrap">
+
+            <a class="brand" href="index.html">
+
+                <span class="mark">
+                    <i></i>
+                    <i></i>
+                    <i></i>
+                </span>
+
+                Andi I.
+
+                <small>
+                    Data Analyst &amp; Data Scientist
+                </small>
+
+            </a>
+
+
+            <button
+                aria-controls="nav"
+                aria-expanded="false"
+                class="menu">
+
+                Menu
+
+            </button>
+
+
+            <nav aria-label="Main navigation" id="nav">
+
+                <a href="index.html">
+                    Home
+                </a>
+
+                <a aria-current="page" href="about.html">
+                    About
+                </a>
+
+                <a href="resume.html">
+                    Experience
+                </a>
+
+                <a href="research.html">
+                    Research &amp; Publications
+                </a>
+
+                <a href="portfolio.html">
+                    Projects
+                </a>
+
+                <a href="services.html">
+                    Achievements
+                </a>
+
+                <a href="contact.html">
+                    Contact
+                </a>
+
+            </nav>
+
+
+            <button
+                aria-label="Toggle color theme"
+                class="theme"
+                id="theme">
+
+                ◐
+
+            </button>
+
         </div>
-        <h1>
-         About me
-        </h1>
-        <p class="lead">
-         Applied statistics, computational methods and real-world data analysis.
-        </p>
-       </section>
-       <h2>
-        Andi Illa Erviani Nensi
-       </h2>
-       <p>
-        I hold a Bachelor’s degree in Mathematics and am completing a Master’s degree in
-            Statistics and Data Science at IPB University. My experience includes freelance data
-            analytics, climate data management, machine learning engineering and statistical
-            education.
-       </p>
-       <p>
-        My current interests include predictive modeling and interdisciplinary research. I am
-            exploring computational social science, SNA and text mining as future research
-            directions.
-       </p>
-      </div>
-     </div>
-     <div class="research-strip">
-      <h2>
-       Research Interests
-      </h2>
-      <div class="focus-grid">
-       <div>
-        Statistical Modeling & Simulation
-       </div>
-       <div>
-        Machine Learning & Deep Learning
-       </div>
-       <div>
-        Time Series Analysis & Forecasting
-       </div>
-       <div>
-        Computational Social Science
-        <small>
-         (emerging)
-        </small>
-       </div>
-       <div>
-        Spatio-Temporal Data Analysis
-       </div>
-       <div>
-        Applied Data Science
-       </div>
-      </div>
-     </div>
-    </div>
-    <aside class="about-right">
-     <section class="section">
-      <h2>
-       Education
-      </h2>
-      <div class="panel">
-       <h3>
-        IPB University
-       </h3>
-       <p>
-        M.Sc. Statistics and Data Science · Aug 2024–Present
-       </p>
-       <h3>
-        Universitas Negeri Makassar
-       </h3>
-       <p>
-        B.Sc. Mathematics · Sept 2020–Jan 2024 · GPA 3.75
-       </p>
-      </div>
-     </section>
-     <section class="panel">
-      <h2>
-       Experience
-      </h2>
-      <p>
-       <strong>
-        Teaching Assistant
-       </strong>
-       — IPB University
-      </p>
-      <p>
-       <strong>
-        Machine Learning Engineer
-       </strong>
-       — GoDentist
-      </p>
-      <p>
-       <strong>
-        Data Management Staff
-       </strong>
-       — BMKG
-      </p>
-      <p>
-       <strong>
-        Freelance Data Analytics
-       </strong>
-       — Dapoer Data
-      </p>
-      <a href="resume.html">
-       Full experience →
-      </a>
-     </section>
-     <section class="section">
-      <h2>
-       Technical expertise
-      </h2>
-      <div class="grid">
-       <div class="panel">
-        <h3>
-         Statistical Analysis
-        </h3>
-        <div class="tags">
-         <span>
-          Exploratory Data Analysis
-         </span>
-         <span>
-          Regression Analysis
-         </span>
-         <span>
-            Hypotesis Testing
-         </span>
-         <span>
-            Multivariate Analysis
-         </span>
-         <span>
-            Spatial Statistics
-         </span>
-         <span>
-            Missing Data Imputation
-         </span>
-         <span>
-          Model evaluation
-         </span>
+
+    </header>
+
+
+    <!-- ==============================================
+         MAIN CONTENT
+         ============================================== -->
+
+    <main class="wrap page-about" id="main">
+
+        <div class="about-layout">
+
+
+            <!-- ======================================
+                 01. PROFESSIONAL PROFILE
+                 ====================================== -->
+
+            <div class="about-left">
+
+                <div class="bio-layout">
+
+
+                    <!-- PROFILE PHOTO -->
+
+                    <div class="portrait">
+
+                        <img
+                            src="assets/img/about.jpg"
+                            alt="Andi Illa Erviani Nensi"
+                            class="asset"
+                            loading="eager"
+                        />
+
+                    </div>
+
+
+                    <!-- BIOGRAPHY -->
+
+                    <div class="panel">
+
+                        <section class="intro">
+
+                            <div class="eyebrow">
+                                Profile
+                            </div>
+
+                            <h1>
+                                About me
+                            </h1>
+
+                            <p class="lead">
+                                Applied statistics, computational methods
+                                and real-world data analysis.
+                            </p>
+
+                        </section>
+
+
+                        <h2>
+                            Andi Illa Erviani Nensi
+                        </h2>
+
+                        <p>
+                            I hold a Bachelor's degree in Mathematics
+                            from Universitas Negeri Makassar and am
+                            completing my Master's degree in Statistics
+                            and Data Science at IPB University.
+                            My academic and professional experience
+                            spans statistical modelling, machine learning,
+                            climate and environmental data analysis,
+                            and computational research.
+                        </p>
+
+                        <p>
+                            I have been involved in research projects,
+                            scientific publications, and data-driven
+                            application development, with a particular
+                            focus on integrating statistical methods
+                            and machine learning to address real-world
+                            challenges. My experience also includes
+                            freelance data analytics, climate data
+                            management, machine learning engineering,
+                            and statistical teaching.
+                        </p>
+
+                        <p>
+                            My research interests include statistical
+                            learning, predictive modelling,
+                            spatio-temporal analysis, and interdisciplinary
+                            data science. I am also exploring computational
+                            social science, social network analysis (SNA),
+                            and text mining as emerging research directions.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ==================================
+                     02. RESEARCH INTERESTS
+                     ================================== -->
+
+                <div class="research-strip">
+
+                    <h2>
+                        Research Interests
+                    </h2>
+
+                    <div class="focus-grid">
+
+                        <div>
+                            Statistical Modeling &amp; Simulation
+                        </div>
+
+                        <div>
+                            Machine Learning &amp; Deep Learning
+                        </div>
+
+                        <div>
+                            Time Series Analysis &amp; Forecasting
+                        </div>
+
+                        <div>
+                            Computational Social Science
+
+                            <small>
+                                (emerging)
+                            </small>
+                        </div>
+
+                        <div>
+                            Spatio-Temporal Data Analysis
+                        </div>
+
+                        <div>
+                            Applied Data Science
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ======================================
+                 BOTTOM SECTION
+                 ====================================== -->
+
+            <div class="about-bottom">
+
+
+                <!-- ==================================
+                     03. EDUCATION & EXPERIENCE
+                     ================================== -->
+
+                <div class="education-experience-grid">
+
+
+                    <!-- EDUCATION -->
+
+                    <section class="section">
+
+                        <h2>
+                            Education
+                        </h2>
+
+                        <div class="panel">
+
+                            <div class="expertise-icon">
+
+                                <svg viewBox="0 0 24 24"
+                                     aria-hidden="true">
+
+                                    <path d="M2 10L12 5L22 10L12 15Z"/>
+
+                                    <path d="M6 12V17
+                                             Q12 21 18 17V12"/>
+
+                                    <path d="M22 10V17"/>
+
+                                </svg>
+
+                            </div>
+
+
+                            <br/>
+
+
+                            <div class="education-item">
+
+                                <h3>
+                                    IPB University
+                                </h3>
+
+                                <p>
+                                    M.Sc. Statistics and Data Science
+                                </p>
+
+                                <p>
+                                    August 2024 – Present
+                                </p>
+
+                            </div>
+
+
+                            <div class="education-item">
+
+                                <h3>
+                                    Universitas Negeri Makassar
+                                </h3>
+
+                                <p>
+                                    B.Sc. Mathematics
+                                </p>
+
+                                <p>
+                                    September 2020 – January 2024
+                                </p>
+
+                                <p>
+                                    GPA: 3.75 / 4.00
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </section>
+
+
+                    <!-- EXPERIENCE -->
+
+                    <section class="section">
+
+                        <h2>
+                            Experience
+                        </h2>
+
+                        <div class="panel">
+
+                            <div class="expertise-icon">
+
+                                <svg viewBox="0 0 24 24"
+                                     aria-hidden="true">
+
+                                    <rect
+                                        x="3" y="7"
+                                        width="18" height="14"
+                                        rx="2"
+                                    />
+
+                                    <path d="M8 7V4H16V7"/>
+
+                                    <path d="M3 13H21"/>
+
+                                    <path d="M10 12V15H14V12"/>
+
+                                </svg>
+
+                            </div>
+
+
+                            <br/>
+
+
+                            <div class="experience-item">
+
+                                <h3>
+                                    Teaching Assistant
+                                </h3>
+
+                                <p>
+                                    IPB University
+                                </p>
+
+                            </div>
+
+
+                            <div class="experience-item">
+
+                                <h3>
+                                    Machine Learning Engineer
+                                </h3>
+
+                                <p>
+                                    GoDentist
+                                </p>
+
+                            </div>
+
+
+                            <div class="experience-item">
+
+                                <h3>
+                                    Data Management Staff
+                                </h3>
+
+                                <p>
+                                    BMKG
+                                </p>
+
+                            </div>
+
+
+                            <div class="experience-item">
+
+                                <h3>
+                                    Freelance Data Analytics
+                                </h3>
+
+                                <p>
+                                    Dapoer Data
+                                </p>
+
+                            </div>
+
+
+                            <a class="experience-link"
+                               href="resume.html">
+
+                                Full experience →
+
+                            </a>
+
+                        </div>
+
+                    </section>
+
+                </div>
+
+
+                <!-- ==================================
+                     04. TECHNICAL EXPERTISE
+                     ================================== -->
+
+                <section class="section">
+
+                    <h2>
+                        Technical Expertise
+                    </h2>
+
+                    <p class="expertise-description">
+                        Statistical methods, programming languages,
+                        analytical tools, and machine learning
+                        techniques applied across research and
+                        data science projects.
+                    </p>
+
+
+                    <div class="expertise-grid">
+
+
+                        <!-- 01. STATISTICAL ANALYSIS -->
+
+                        <div class="panel">
+
+                            <div class="expertise-icon">
+
+                                <svg viewBox="0 0 24 24"
+                                     aria-hidden="true">
+
+                                    <path d="M3 3V21H21"/>
+
+                                    <path d="M7 16V11"/>
+
+                                    <path d="M12 16V7"/>
+
+                                    <path d="M17 16V4"/>
+
+                                </svg>
+
+                            </div>
+
+                            <h3>
+                                Statistical Analysis
+                            </h3>
+
+                            <div class="tags">
+
+                                <span>
+                                    Exploratory Data Analysis
+                                </span>
+
+                                <span>
+                                    Regression Analysis
+                                </span>
+
+                                <span>
+                                    Hypothesis Testing
+                                </span>
+
+                                <span>
+                                    Multivariate Analysis
+                                </span>
+
+                                <span>
+                                    Spatial Statistics
+                                </span>
+
+                                <span>
+                                    Missing Data Imputation
+                                </span>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- 02. PROGRAMMING & DATABASES -->
+
+                        <div class="panel">
+
+                            <div class="expertise-icon">
+
+                                <svg viewBox="0 0 24 24"
+                                     aria-hidden="true">
+
+                                    <path d="M8 6L2 12L8 18"/>
+
+                                    <path d="M16 6L22 12L16 18"/>
+
+                                    <path d="M14 3L10 21"/>
+
+                                </svg>
+
+                            </div>
+
+                            <h3>
+                                Programming &amp; Databases
+                            </h3>
+
+                            <div class="tags">
+
+                                <span>Python</span>
+                                <span>R</span>
+                                <span>SQL</span>
+                                <span>MATLAB</span>
+                                <span>Visual Basic</span>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- 03. VISUALIZATION & BI -->
+
+                        <div class="panel">
+
+                            <div class="expertise-icon">
+
+                                <svg viewBox="0 0 24 24"
+                                     aria-hidden="true">
+
+                                    <rect
+                                        x="3" y="3"
+                                        width="18" height="18"
+                                        rx="2"
+                                    />
+
+                                    <path d="M3 9H21"/>
+
+                                    <path d="M10 9V21"/>
+
+                                    <path d="M13 17L16 13L19 15"/>
+
+                                </svg>
+
+                            </div>
+
+                            <h3>
+                                Visualization &amp; Business Intelligence
+                            </h3>
+
+                            <div class="tags">
+
+                                <span>Power BI</span>
+                                <span>Tableau</span>
+                                <span>Microsoft Excel</span>
+                                <span>Google Sheets</span>
+                                <span>Looker Studio</span>
+                                <span>R Shiny</span>
+                                <span>Matplotlib</span>
+                                <span>Seaborn</span>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- 04. MACHINE LEARNING -->
+
+                        <div class="panel">
+
+                            <div class="expertise-icon">
+
+                                <svg viewBox="0 0 24 24"
+                                     aria-hidden="true">
+
+                                    <circle cx="5" cy="5" r="2"/>
+                                    <circle cx="5" cy="19" r="2"/>
+
+                                    <circle cx="12" cy="8" r="2"/>
+                                    <circle cx="12" cy="16" r="2"/>
+
+                                    <circle cx="19" cy="12" r="2"/>
+
+                                    <path d="M7 5L10 8"/>
+                                    <path d="M7 5L10 16"/>
+                                    <path d="M7 19L10 8"/>
+                                    <path d="M7 19L10 16"/>
+                                    <path d="M14 8L17 12"/>
+                                    <path d="M14 16L17 12"/>
+
+                                </svg>
+
+                            </div>
+
+                            <h3>
+                                Machine Learning &amp; Deep Learning
+                            </h3>
+
+                            <div class="tags">
+
+                                <span>Classification</span>
+                                <span>Clustering</span>
+                                <span>Neural Networks</span>
+                                <span>Predictive Modeling</span>
+                                <span>Model Evaluation</span>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- 05. TIME SERIES & FORECASTING -->
+
+                        <div class="panel">
+
+                            <div class="expertise-icon">
+
+                                <svg viewBox="0 0 24 24"
+                                     aria-hidden="true">
+
+                                    <path d="M3 3V21H21"/>
+
+                                    <path d="M5 16L9 10L13 14L20 5"/>
+
+                                    <path d="M15 5H20V10"/>
+
+                                </svg>
+
+                            </div>
+
+                            <h3>
+                                Time Series &amp; Forecasting
+                            </h3>
+
+                            <div class="tags">
+
+                                <span>ARIMA</span>
+                                <span>SARIMAX</span>
+                                <span>LSTM</span>
+                                <span>Hybrid Modeling</span>
+                                <span>Spatio-Temporal Modeling</span>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- 06. DATA PROCESSING & TOOLS -->
+
+                        <div class="panel">
+
+                            <div class="expertise-icon">
+
+                                <svg viewBox="0 0 24 24"
+                                     aria-hidden="true">
+
+                                    <ellipse
+                                        cx="12" cy="5"
+                                        rx="8" ry="3"
+                                    />
+
+                                    <path d="M4 5V12
+                                             C4 16 20 16 20 12V5"/>
+
+                                    <path d="M4 12V19
+                                             C4 23 20 23 20 19V12"/>
+
+                                </svg>
+
+                            </div>
+
+                            <h3>
+                                Data Processing, Libraries &amp; Tools
+                            </h3>
+
+                            <div class="tags">
+
+                                <span>Data Cleaning</span>
+                                <span>Pandas</span>
+                                <span>NumPy</span>
+                                <span>scikit-learn</span>
+                                <span>TensorFlow</span>
+                                <span>Keras</span>
+                                <span>SPSS</span>
+                                <span>Maple</span>
+                                <span>Git</span>
+                                <span>Google Colab</span>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+            </div>
+
         </div>
-       </div>
-       <div class="panel">
-        <h3>
-         Programming & Databases
-        </h3>
-        <div class="tags">
-         <span>
-          Python
-         </span>
-         <span>
-          R
-         </span>
-         <span>
-          SQL
-         </span>
-         <span>
-          MATLAB
-         </span>
-         <span>
-            Maple
-         </span>
-         <span>
-            Git
-         </span>
-         <span>
-            SPSS
-         </span>
-         <span>
-            Google Colab
-         </span>
-         <span>
-            Visual Basic
-         </span>
+
+    </main>
+
+
+    <!-- ==============================================
+         FOOTER / PROFESSIONAL LINKS
+         ============================================== -->
+
+    <footer>
+
+        <div class="wrap foot">
+
+            <div>
+
+                <strong>
+                    Andi Illa Erviani Nensi
+                </strong>
+
+                <p>
+                    Applied statistics · Data science · Research
+                </p>
+
+            </div>
+
+
+            <div>
+
+                <a class="textlink"
+                   href="https://www.linkedin.com/in/andi-illa-erviani-nensi-22b3481b9/"
+                   rel="noopener noreferrer"
+                   target="_blank">
+
+                    LinkedIn
+
+                </a>
+
+                ·
+
+                <a class="textlink"
+                   href="https://github.com/Andiilla"
+                   rel="noopener noreferrer"
+                   target="_blank">
+
+                    GitHub
+
+                </a>
+
+                ·
+
+                <a class="textlink"
+                   href="mailto:andiillarvianinensi@gmail.com">
+
+                    Email
+
+                </a>
+
+                ·
+
+                <a class="textlink"
+                   href="https://scholar.google.com/citations?hl=id&amp;user=TfALKOEAAAAJ"
+                   rel="noopener noreferrer"
+                   target="_blank">
+
+                    Google Scholar
+
+                </a>
+
+
+                <p>
+
+                    Original template credit:
+
+                    <a href="https://bootstrapmade.com/">
+                        BootstrapMade
+                    </a>
+
+                </p>
+
+            </div>
+
         </div>
-       </div>
-       <div class="panel">
-        <h3>
-         Visualization &amp; Business Intelligence
-        </h3>
-        <div class="tags">
-         <span>
-          Power BI
-         </span>
-         <span>
-          Tableau
-         </span>
-         <span>
-          Microsoft Excel
-         </span>
-         <span>
-          Google Sheets
-         </span>
-         <span>
-            Looker Studio
-         </span>
-         <span>
-            R Shyny
-         </span>
-        </div>
-       </div>
-       <div class="panel">
-        <h3>
-         Machine Learning & Deep Learning
-        </h3>
-        <div class="tags">
-         <span>
-          TensorFlow
-         </span>
-         <span>
-          Keras
-         </span>
-         <span>
-          Classification
-         </span>
-         <span>
-          Clustering
-         </span>
-         <span>
-            Neural Networks
-         </span>
-         <span>
-            Predictive Modeling
-         </span>
-         <span>
-            Model Evaluation
-         </span>
-        </div>
-       </div>
-      </div>
-     </section>
-     <section class="section">
-      <h2>
-       Time Series & Forecasting
-      </h2>
-      <div class="tags">
-       <span>
-        ARIMA
-       </span>
-       <span>
-        SARIMAX
-       </span>
-       <span>
-        LSTM
-       </span>
-       <span>
-        Hybrid Modeling
-       </span>
-       <span>
-        Spatio-Temporal Modeling
-       </span>
-      </div>
-     <section class="section">
-      <h2>
-       Additional technical competencies
-      </h2>
-      <div class="tags">
-       <span>
-        Pandas
-       </span>
-       <span>
-        NumPy
-       </span>
-       <span>
-        Matplotlib
-       </span>
-       <span>
-        scikit-learn
-       </span>
-       <span>
-        Maple
-       </span>
-       <span>
-        Google Data Studio
-       </span>
-       <span>
-        Seaborn
-       </span>
-       <span>
-        Deep learning
-       </span>
-       <span>
-        Data cleaning
-       </span>
-       <span>
-        Predictive modeling
-       </span>
-      </div>
-     </section>
-    </aside>
-   </div>
-  </main>
-  <!-- FOOTER / PROFESSIONAL LINKS -->
-  <footer>
-   <div class="wrap foot">
-    <div>
-     <strong>
-      Andi Illa Erviani Nensi
-     </strong>
-     <p>
-      Applied statistics · Data science · Research
-     </p>
-    </div>
-    <div>
-     <a class="textlink" href="https://www.linkedin.com/in/andi-illa-erviani-nensi-22b3481b9/" rel="noopener noreferrer" target="_blank">
-      LinkedIn
-     </a>
-     ·
-     <a class="textlink" href="https://github.com/Andiilla" rel="noopener noreferrer" target="_blank">
-      GitHub
-     </a>
-     ·
-     <a class="textlink" href="mailto:andiillarvianinensi@gmail.com">
-      Email
-     </a>
-     ·
-     <a class="textlink" href="https://scholar.google.com/citations?hl=id&amp;user=TfALKOEAAAAJ" rel="noopener noreferrer" target="_blank">
-      Google Scholar
-     </a>
-     <p>
-      Original template credit:
-      <a href="https://bootstrapmade.com/">
-       BootstrapMade
-      </a>
-     </p>
-    </div>
-   </div>
-  </footer>
- </body>
+
+    </footer>
+
+</body>
+
 </html>
