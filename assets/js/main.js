@@ -244,4 +244,41 @@
    */
   new PureCounter();
 
+
+/* =====================================================
+   GLOBAL FAVICON — ALL WEBSITE PAGES
+   ===================================================== */
+
+(function initGlobalFavicon() {
+
+    const faviconPath = "assets/img/favicon.png";
+
+    // Set browser tab favicon
+    let favicon = document.querySelector('link[rel="icon"]');
+
+    if (!favicon) {
+        favicon = document.createElement("link");
+        favicon.rel = "icon";
+        document.head.appendChild(favicon);
+    }
+
+    favicon.type = "image/png";
+    favicon.href = faviconPath;
+
+    // Set Apple touch icon
+    let appleIcon = document.querySelector(
+        'link[rel="apple-touch-icon"]'
+    );
+
+    if (!appleIcon) {
+        appleIcon = document.createElement("link");
+        appleIcon.rel = "apple-touch-icon";
+        document.head.appendChild(appleIcon);
+    }
+
+    appleIcon.href = faviconPath;
+
+})();
+
+
 })()
