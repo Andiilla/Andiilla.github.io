@@ -1,212 +1,1107 @@
+
 <!DOCTYPE html>
 <html lang="en">
- <head>
-  <meta charset="utf-8"/>
-  <meta content="width=device-width,initial-scale=1" name="viewport"/>
-  <title>
-   Nafasku.ai | Andi Illa Erviani Nensi
-  </title>
-  <meta content="Nafasku.ai — Andi Illa Erviani Nensi, applied statistics, data science and research." name="description"/>
-  <meta content="Nafasku.ai | Andi Illa" property="og:title"/>
-  <meta content="website" property="og:type"/>
-  <meta content="#0d766e" name="theme-color"/>
-  <link href="assets/css/portfolio-v3.css" rel="stylesheet"/>
-  <script defer="" src="assets/js/portfolio-v3.js">
-  </script>
- </head>
- <body>
-  <a class="skip" href="#main">
-   Skip to content
-  </a>
-  <!-- HEADER / NAVIGATION -->
-  <header>
-   <div class="navwrap">
-    <a class="brand" href="index.html">
-     <span class="mark">
-      <i>
-      </i>
-      <i>
-      </i>
-      <i>
-      </i>
-     </span>
-     Andi I.
-     <small>
-      Data Analyst &amp; Data Scientist
-     </small>
+
+<head>
+
+    <meta charset="utf-8"/>
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1"/>
+
+    <title>Nafasku.ai | Andi Illa Erviani Nensi</title>
+
+    <meta name="description"
+          content="Nafasku.ai — Air Quality Monitoring, Forecasting and Research Innovation."/>
+
+    <meta property="og:title"
+          content="Nafasku.ai | Andi Illa"/>
+
+    <meta property="og:type"
+          content="website"/>
+
+    <meta name="theme-color"
+          content="#5741bb"/>
+
+    <link rel="stylesheet"
+          href="assets/css/portfolio-v3.css"/>
+
+    <script defer
+            src="assets/js/portfolio-v3.js">
+    </script>
+
+
+    <!-- ==============================================
+         CUSTOM HKI STYLING
+         ============================================== -->
+
+    <style>
+
+        /* ==========================================
+           HKI MAIN SECTION
+           ========================================== */
+
+        .page-nafasku .hki-section {
+            margin-top: 48px;
+            margin-bottom: 48px;
+        }
+
+        .page-nafasku .hki-container {
+            padding: clamp(20px, 4vw, 36px);
+            background: var(--surface, #fffdfb);
+            border: 1px solid var(--line, #e5dcd9);
+            border-radius: 24px;
+            box-shadow: 0 16px 45px rgba(87, 65, 187, 0.08);
+            overflow: hidden;
+            position: relative;
+        }
+
+
+        /* Decorative accent */
+
+        .page-nafasku .hki-container::before {
+            content: "";
+            display: block;
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+
+            background: linear-gradient(
+                90deg,
+                #79c8f2,
+                #6c7bff,
+                #5a3ff0,
+                #f230b5
+            );
+        }
+
+
+        /* ==========================================
+           HKI HEADER
+           ========================================== */
+
+        .page-nafasku .hki-header {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            margin-bottom: 26px;
+        }
+
+        .page-nafasku .hki-icon {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+
+            width: 68px;
+            height: 68px;
+
+            border-radius: 20px;
+
+            background: linear-gradient(
+                145deg,
+                rgba(121, 200, 242, 0.18),
+                rgba(90, 63, 240, 0.14),
+                rgba(242, 48, 181, 0.10)
+            );
+
+            color: var(--accent, #5741bb);
+
+            transition:
+                transform 0.3s ease,
+                box-shadow 0.3s ease;
+        }
+
+        .page-nafasku .hki-icon:hover {
+            transform: scale(1.10) rotate(-4deg);
+
+            box-shadow:
+                0 10px 25px rgba(90, 63, 240, 0.15);
+        }
+
+        .page-nafasku .hki-icon svg {
+            width: 34px;
+            height: 34px;
+
+            stroke: currentColor;
+            stroke-width: 1.7;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+
+            fill: none;
+        }
+
+        .page-nafasku .hki-header h2 {
+            margin: 6px 0;
+            font-size: clamp(1.45rem, 3vw, 2rem);
+            line-height: 1.3;
+        }
+
+        .page-nafasku .hki-header p {
+            margin: 0;
+        }
+
+        .page-nafasku .hki-label {
+            color: var(--accent, #5741bb);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 11px;
+            font-weight: 700;
+        }
+
+
+        /* ==========================================
+           HKI DESCRIPTION
+           ========================================== */
+
+        .page-nafasku .hki-description {
+            padding-top: 24px;
+            border-top: 1px solid var(--line, #e5dcd9);
+            margin-bottom: 28px;
+        }
+
+        .page-nafasku .hki-description h3 {
+            margin-top: 0;
+            margin-bottom: 12px;
+            font-size: 1.3rem;
+        }
+
+        .page-nafasku .hki-description p {
+            line-height: 1.8;
+            max-width: 850px;
+        }
+
+
+        /* ==========================================
+           PDF DOCUMENT INFORMATION
+           ========================================== */
+
+        .page-nafasku .hki-file-info {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+
+            padding: 18px 20px;
+            margin-bottom: 18px;
+
+            background: var(--soft, #f0eaf8);
+            border: 1px solid var(--line, #e5dcd9);
+            border-radius: 14px;
+        }
+
+        .page-nafasku .hki-file-icon {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            width: 44px;
+            height: 48px;
+            flex-shrink: 0;
+
+            border-radius: 10px;
+
+            color: white;
+
+            background: linear-gradient(
+                135deg,
+                #5741bb,
+                #a82680
+            );
+        }
+
+        .page-nafasku .hki-file-icon svg {
+            width: 24px;
+            height: 24px;
+
+            fill: none;
+            stroke: currentColor;
+            stroke-width: 1.7;
+            stroke-linejoin: round;
+            stroke-linecap: round;
+        }
+
+        .page-nafasku .hki-file-info strong {
+            display: block;
+            margin-bottom: 4px;
+        }
+
+        .page-nafasku .hki-file-info small {
+            color: var(--muted, #635d6c);
+        }
+
+        .page-nafasku .hki-file-info a {
+            margin-left: auto;
+            font-size: 22px;
+            color: var(--accent, #5741bb);
+        }
+
+
+        /* ==========================================
+           PDF VIEWER
+           ========================================== */
+
+        .page-nafasku .hki-pdf-wrapper {
+            width: 100%;
+            overflow: hidden;
+
+            border-radius: 16px;
+            border: 1px solid var(--line, #e5dcd9);
+
+            background: var(--soft, #f0eaf8);
+        }
+
+        .page-nafasku .hki-pdf {
+            display: block;
+
+            width: 100%;
+            height: 780px;
+
+            border: none;
+        }
+
+        .page-nafasku .pdf-fallback {
+            padding: 35px;
+            text-align: center;
+        }
+
+        .page-nafasku .pdf-caption {
+            margin-top: 12px;
+            font-size: 13px;
+            color: var(--muted, #635d6c);
+            text-align: center;
+        }
+
+
+        /* ==========================================
+           ACTION BUTTONS
+           ========================================== */
+
+        .page-nafasku .hki-actions {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 14px;
+
+            margin-top: 24px;
+        }
+
+        .page-nafasku .hki-actions .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 9px;
+
+            padding: 14px 22px;
+
+            transition:
+                transform 0.25s ease,
+                box-shadow 0.25s ease;
+        }
+
+        .page-nafasku .hki-actions .btn:hover {
+            transform: translateY(-3px);
+        }
+
+        .page-nafasku .hki-actions .btn:active {
+            transform: scale(0.96);
+        }
+
+        .page-nafasku .hki-actions svg {
+            width: 18px;
+            height: 18px;
+
+            stroke: currentColor;
+            stroke-width: 1.8;
+            stroke-linejoin: round;
+            stroke-linecap: round;
+
+            fill: none;
+        }
+
+
+        /* ==========================================
+           RESPONSIVE — TABLET
+           ========================================== */
+
+        @media (max-width: 1024px) {
+
+            .page-nafasku .hki-pdf {
+                height: 650px;
+            }
+
+        }
+
+
+        /* ==========================================
+           RESPONSIVE — MOBILE
+           ========================================== */
+
+        @media (max-width: 768px) {
+
+            .page-nafasku .hki-section {
+                margin-top: 30px;
+                margin-bottom: 30px;
+            }
+
+            .page-nafasku .hki-container {
+                padding: 20px;
+                border-radius: 18px;
+            }
+
+            .page-nafasku .hki-header {
+                align-items: flex-start;
+                gap: 14px;
+            }
+
+            .page-nafasku .hki-icon {
+                width: 52px;
+                height: 52px;
+                border-radius: 14px;
+            }
+
+            .page-nafasku .hki-icon svg {
+                width: 27px;
+                height: 27px;
+            }
+
+            .page-nafasku .hki-pdf {
+                height: 480px;
+            }
+
+            .page-nafasku .hki-actions {
+                align-items: stretch;
+                flex-direction: column;
+            }
+
+            .page-nafasku .hki-actions .btn {
+                width: 100%;
+                box-sizing: border-box;
+            }
+
+        }
+
+
+        /* ==========================================
+           ACCESSIBILITY — REDUCED MOTION
+           ========================================== */
+
+        @media (prefers-reduced-motion: reduce) {
+
+            .page-nafasku .hki-icon,
+            .page-nafasku .hki-actions .btn {
+                transition: none;
+            }
+
+            .page-nafasku .hki-icon:hover,
+            .page-nafasku .hki-actions .btn:hover,
+            .page-nafasku .hki-actions .btn:active {
+                transform: none;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+    <a class="skip" href="#main">
+        Skip to content
     </a>
-    <button aria-controls="nav" aria-expanded="false" class="menu">
-     Menu
-    </button>
-    <nav aria-label="Main navigation" id="nav">
-     <a href="index.html">
-      Home
-     </a>
-     <a href="about.html">
-      About
-     </a>
-     <a href="resume.html">
-      Experience
-     </a>
-     <a href="research.html">
-      Research &amp; Publications
-     </a>
-     <a aria-current="page" href="portfolio.html">
-      Projects
-     </a>
-     <a href="services.html">
-      Achievements
-     </a>
-     <a href="contact.html">
-      Contact
-     </a>
-    </nav>
-    <button aria-label="Toggle color theme" class="theme" id="theme">
-     ◐
-    </button>
-   </div>
-  </header>
-  <!-- MAIN CONTENT — EDIT PAGE CONTENT HERE -->
-  <main class="wrap page-nafasku" id="main">
-   <a class="textlink" href="portfolio.html">
-    ← All projects
-   </a>
-   <section class="case-hero">
-    <div>
-     <div class="eyebrow">
-      BIMA funded research · 2025
-     </div>
-     <h1>
-      Nafasku
-      <em>
-       .ai
-      </em>
-     </h1>
-     <h2>
-      Air Quality Monitoring &amp; Forecasting
-     </h2>
-     <p class="lead">
-      Spatio-temporal PM2.5 forecasting using hybrid ST-ARIMAX–LSTM for air quality decision support.
-     </p>
-     <div class="tags">
-      <span>
-       PM2.5
-      </span>
-      <span>
-       ST-ARIMAX–LSTM
-      </span>
-      <span>
-       Shiny
-      </span>
-     </div>
-     <a class="btn" href="https://andiilla.shinyapps.io/nafasku_ai/" rel="noopener" target="_blank">
-      Launch live dashboard ↗
-     </a>
-    </div>
-    <div class="case-visual">
-     <img alt="Air quality forecasting concept" src="assets/img/v3/nafasku.png"/>
-     <p class="muted">
-      Concept artwork; open the live application for actual output.
-     </p>
-    </div>
-   </section>
-   <section class="case-grid">
-    <div>
-     <article class="panel">
-      <h2>
-       Problem
-      </h2>
-      <p>
-       Air quality forecasting can support timely interpretation of PM2.5 conditions.
-      </p>
-     </article>
-     <article class="panel">
-      <h2>
-       Approach
-      </h2>
-      <p>
-       Combine spatio-temporal statistical modeling with LSTM forecasting.
-      </p>
-     </article>
-    </div>
-    <article class="panel">
-     <h2>
-      Data &amp; Methodology
-     </h2>
-     <ol>
-      <li>
-       Air quality data
-      </li>
-      <li>
-       Spatio-temporal modeling
-      </li>
-      <li>
-       Hybrid ST-ARIMAX–LSTM
-      </li>
-      <li>
-       Forecasting dashboard
-      </li>
-     </ol>
-     <p class="muted">
-      Conceptual workflow based on the CV.
-     </p>
-    </article>
-    <article class="panel">
-     <h2>
-      Research Output
-     </h2>
-     <p>
-      BIMA-funded project and interactive Shiny application.
-     </p>
-     <a href="https://andiilla.shinyapps.io/nafasku_ai/">
-      Explore actual output →
-     </a>
-    </article>
-    <article class="panel">
-     <h2>
-      Intended Impact
-     </h2>
-     <p>
-      Support air quality decision-making through accessible forecasting information.
-     </p>
-    </article>
-   </section>
-  </main>
-  <!-- FOOTER / PROFESSIONAL LINKS -->
-  <footer>
-   <div class="wrap foot">
-    <div>
-     <strong>
-      Andi Illa Erviani Nensi
-     </strong>
-     <p>
-      Applied statistics · Data science · Research
-     </p>
-    </div>
-    <div>
-     <a class="textlink" href="https://www.linkedin.com/in/andi-illa-erviani-nensi-22b3481b9/" rel="noopener noreferrer" target="_blank">
-      LinkedIn
-     </a>
-     ·
-     <a class="textlink" href="https://github.com/Andiilla" rel="noopener noreferrer" target="_blank">
-      GitHub
-     </a>
-     ·
-     <a class="textlink" href="mailto:andiillarvianinensi@gmail.com">
-      Email
-     </a>
-     ·
-     <a class="textlink" href="https://scholar.google.com/citations?hl=id&amp;user=TfALKOEAAAAJ" rel="noopener noreferrer" target="_blank">
-      Google Scholar
-     </a>
-     <p>
-      Original template credit:
-      <a href="https://bootstrapmade.com/">
-       BootstrapMade
-      </a>
-     </p>
-    </div>
-   </div>
-  </footer>
- </body>
+
+
+    <!-- ==============================================
+         HEADER / NAVIGATION
+         ============================================== -->
+
+    <header>
+
+        <div class="navwrap">
+
+            <a class="brand" href="index.html">
+
+                <span class="mark">
+                    <i></i>
+                    <i></i>
+                    <i></i>
+                </span>
+
+                Andi I.
+
+                <small>
+                    Data Analyst &amp; Data Scientist
+                </small>
+
+            </a>
+
+
+            <button
+                class="menu"
+                aria-controls="nav"
+                aria-expanded="false">
+
+                Menu
+
+            </button>
+
+
+            <nav aria-label="Main navigation" id="nav">
+
+                <a href="index.html">
+                    Home
+                </a>
+
+                <a href="about.html">
+                    About
+                </a>
+
+                <a href="resume.html">
+                    Experience
+                </a>
+
+                <a href="research.html">
+                    Research &amp; Publications
+                </a>
+
+                <a aria-current="page"
+                   href="portfolio.html">
+
+                    Projects
+
+                </a>
+
+                <a href="services.html">
+                    Achievements
+                </a>
+
+                <a href="contact.html">
+                    Contact
+                </a>
+
+            </nav>
+
+
+            <button
+                class="theme"
+                id="theme"
+                aria-label="Toggle color theme">
+
+                ◐
+
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- ==============================================
+         MAIN CONTENT
+         ============================================== -->
+
+    <main class="wrap page-nafasku" id="main">
+
+
+        <!-- BACK TO PROJECTS -->
+
+        <a class="textlink" href="portfolio.html">
+
+            ← All projects
+
+        </a>
+
+
+        <!-- ==========================================
+             01. PROJECT OVERVIEW
+             ========================================== -->
+
+        <section class="case-hero">
+
+            <div>
+
+                <div class="eyebrow">
+
+                    BIMA funded research · 2025
+
+                </div>
+
+
+                <h1>
+
+                    Nafasku<em>.ai</em>
+
+                </h1>
+
+
+                <h2>
+
+                    Air Quality Monitoring &amp; Forecasting
+
+                </h2>
+
+
+                <p class="lead">
+
+                    Spatio-temporal PM2.5 forecasting using
+                    hybrid ST-ARIMAX–LSTM for air quality
+                    decision support.
+
+                </p>
+
+
+                <div class="tags">
+
+                    <span>PM2.5</span>
+
+                    <span>ST-ARIMAX–LSTM</span>
+
+                    <span>Shiny</span>
+
+                    <span>
+                        Intellectual Property (HKI)
+                    </span>
+
+                </div>
+
+
+                <a class="btn"
+                   href="https://andiilla.shinyapps.io/nafasku_ai/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    Launch live dashboard ↗
+
+                </a>
+
+
+                <a class="btn secondary"
+                   href="#intellectual-property">
+
+                    View HKI Certificate ↓
+
+                </a>
+
+            </div>
+
+
+            <div class="case-visual">
+
+                <img
+                    src="assets/img/v3/nafasku.png"
+                    alt="Nafasku.ai Air Quality Early Warning Dashboard"
+                />
+
+                <p class="muted">
+
+                    Concept artwork; open the live
+                    application for actual output.
+
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==========================================
+             02. PROJECT INFORMATION
+             ========================================== -->
+
+        <section class="case-grid">
+
+            <div>
+
+                <article class="panel">
+
+                    <h2>
+                        Problem
+                    </h2>
+
+                    <p>
+
+                        Air quality forecasting can support
+                        timely interpretation of PM2.5
+                        conditions.
+
+                    </p>
+
+                </article>
+
+
+                <article class="panel">
+
+                    <h2>
+                        Approach
+                    </h2>
+
+                    <p>
+
+                        Combine spatio-temporal statistical
+                        modeling with LSTM forecasting.
+
+                    </p>
+
+                </article>
+
+            </div>
+
+
+            <!-- DATA AND METHODOLOGY -->
+
+            <article class="panel">
+
+                <h2>
+                    Data &amp; Methodology
+                </h2>
+
+                <ol>
+
+                    <li>
+                        Air quality data
+                    </li>
+
+                    <li>
+                        Spatio-temporal modeling
+                    </li>
+
+                    <li>
+                        Hybrid ST-ARIMAX–LSTM
+                    </li>
+
+                    <li>
+                        Forecasting dashboard
+                    </li>
+
+                </ol>
+
+                <p class="muted">
+
+                    Conceptual workflow based on the CV.
+
+                </p>
+
+            </article>
+
+
+            <!-- RESEARCH OUTPUT -->
+
+            <article class="panel">
+
+                <h2>
+                    Research Output
+                </h2>
+
+                <p>
+
+                    BIMA-funded project and interactive
+                    Shiny application, accompanied by
+                    intellectual property documentation.
+
+                </p>
+
+                <a href="https://andiilla.shinyapps.io/nafasku_ai/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    Explore actual output →
+
+                </a>
+
+                <p>
+
+                    <a href="#intellectual-property">
+
+                        View HKI certificate →
+
+                    </a>
+
+                </p>
+
+            </article>
+
+
+            <!-- INTENDED IMPACT -->
+
+            <article class="panel">
+
+                <h2>
+                    Intended Impact
+                </h2>
+
+                <p>
+
+                    Support air quality decision-making
+                    through accessible forecasting
+                    information.
+
+                </p>
+
+            </article>
+
+        </section>
+
+
+        <!-- ==========================================
+             03. INTELLECTUAL PROPERTY RIGHTS (HKI)
+             ========================================== -->
+
+        <section
+            class="section hki-section"
+            id="intellectual-property"
+            aria-labelledby="hki-heading">
+
+            <div class="panel hki-container">
+
+
+                <!-- HKI HEADER -->
+
+                <div class="hki-header">
+
+
+                    <div class="hki-icon">
+
+                        <svg
+                            viewBox="0 0 24 24"
+                            aria-hidden="true">
+
+                            <path
+                                d="M12 2L21 6V11
+                                   C21 16.5 17 20
+                                   12 22
+                                   C7 20 3 16.5
+                                   3 11V6Z"
+                            />
+
+                            <path d="M8 12L11 15L16 9"/>
+
+                        </svg>
+
+                    </div>
+
+
+                    <div>
+
+                        <div class="hki-label">
+
+                            Research Output &amp; Innovation
+
+                        </div>
+
+                        <h2 id="hki-heading">
+
+                            Intellectual Property Rights
+
+                        </h2>
+
+                        <p class="muted">
+
+                            Hak Kekayaan Intelektual (HKI)
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- HKI DESCRIPTION -->
+
+                <div class="hki-description">
+
+                    <h3>
+
+                        Nafasku.ai — Intellectual Property Certificate
+
+                    </h3>
+
+                    <p>
+
+                        Intellectual property documentation
+                        associated with the Nafasku.ai
+                        research project and application
+                        development.
+
+                    </p>
+
+                    <p>
+
+                        The certificate is presented as part
+                        of the project's documented research
+                        and innovation outputs.
+
+                    </p>
+
+                </div>
+
+
+                <!-- PDF FILE INFORMATION -->
+
+                <div class="hki-file-info">
+
+                    <div class="hki-file-icon">
+
+                        <svg
+                            viewBox="0 0 24 24"
+                            aria-hidden="true">
+
+                            <path
+                                d="M14 2H6
+                                   A2 2 0 0 0 4 4
+                                   V20
+                                   A2 2 0 0 0 6 22
+                                   H18
+                                   A2 2 0 0 0 20 20
+                                   V8Z"
+                            />
+
+                            <path d="M14 2V8H20"/>
+
+                            <path d="M8 13H16"/>
+
+                            <path d="M8 17H16"/>
+
+                        </svg>
+
+                    </div>
+
+
+                    <div>
+
+                        <strong>
+
+                            Intellectual Property Certificate
+
+                        </strong>
+
+                        <small>
+
+                            Nafasku.ai · PDF Document
+
+                        </small>
+
+                    </div>
+
+
+                    <a href="assets/docs/hki/nafasku-hki.pdf"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       aria-label="Open HKI certificate in new tab">
+
+                        ↗
+
+                    </a>
+
+                </div>
+
+
+                <!-- ==================================
+                     EMBEDDED PDF VIEWER
+                     ================================== -->
+
+                <div class="hki-pdf-wrapper">
+
+                    <object
+                        class="hki-pdf"
+                        data="assets/docs/hki/nafasku-hki.pdf#toolbar=1&navpanes=0&view=FitH"
+                        type="application/pdf"
+                        aria-label="Nafasku.ai Intellectual Property Certificate">
+
+
+                        <!-- FALLBACK FOR UNSUPPORTED BROWSERS -->
+
+                        <div class="pdf-fallback">
+
+                            <p>
+
+                                Your browser does not support
+                                embedded PDF viewing.
+
+                            </p>
+
+                            <a class="btn"
+                               href="assets/docs/hki/nafasku-hki.pdf"
+                               target="_blank"
+                               rel="noopener noreferrer">
+
+                                Open HKI Certificate ↗
+
+                            </a>
+
+                        </div>
+
+                    </object>
+
+                </div>
+
+
+                <p class="pdf-caption">
+
+                    Nafasku.ai Intellectual Property
+                    Certificate — PDF Document.
+
+                </p>
+
+
+                <!-- ==================================
+                     PDF ACTION BUTTONS
+                     ================================== -->
+
+                <div class="hki-actions">
+
+
+                    <!-- OPEN CERTIFICATE -->
+
+                    <a class="btn"
+                       href="assets/docs/hki/nafasku-hki.pdf"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        <svg
+                            viewBox="0 0 24 24"
+                            aria-hidden="true">
+
+                            <path d="M14 3H21V10"/>
+
+                            <path d="M21 3L10 14"/>
+
+                            <path
+                                d="M10 3H5
+                                   A2 2 0 0 0 3 5
+                                   V19
+                                   A2 2 0 0 0 5 21
+                                   H19
+                                   A2 2 0 0 0 21 19
+                                   V14"
+                            />
+
+                        </svg>
+
+                        Open Certificate
+
+                    </a>
+
+
+                    <!-- DOWNLOAD CERTIFICATE -->
+
+                    <a class="btn secondary"
+                       href="assets/docs/hki/nafasku-hki.pdf"
+                       download="Nafasku-ai-HKI-Certificate.pdf">
+
+                        <svg
+                            viewBox="0 0 24 24"
+                            aria-hidden="true">
+
+                            <path d="M12 3V16"/>
+
+                            <path d="M7 11L12 16L17 11"/>
+
+                            <path d="M4 17V21H20V17"/>
+
+                        </svg>
+
+                        Download PDF
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ==============================================
+         FOOTER / PROFESSIONAL LINKS
+         ============================================== -->
+
+    <footer>
+
+        <div class="wrap foot">
+
+            <div>
+
+                <strong>
+
+                    Andi Illa Erviani Nensi
+
+                </strong>
+
+                <p>
+
+                    Applied statistics · Data science · Research
+
+                </p>
+
+            </div>
+
+
+            <div>
+
+                <a class="textlink"
+                   href="https://www.linkedin.com/in/andi-illa-erviani-nensi-22b3481b9/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    LinkedIn
+
+                </a>
+
+                ·
+
+                <a class="textlink"
+                   href="https://github.com/Andiilla"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    GitHub
+
+                </a>
+
+                ·
+
+                <a class="textlink"
+                   href="mailto:andiillarvianinensi@gmail.com">
+
+                    Email
+
+                </a>
+
+                ·
+
+                <a class="textlink"
+                   href="https://scholar.google.com/citations?hl=id&amp;user=TfALKOEAAAAJ"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    Google Scholar
+
+                </a>
+
+
+                <p>
+
+                    Original template credit:
+
+                    <a href="https://bootstrapmade.com/">
+
+                        BootstrapMade
+
+                    </a>
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+
 </html>
