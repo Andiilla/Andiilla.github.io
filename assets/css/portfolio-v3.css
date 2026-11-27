@@ -1204,3 +1204,389 @@ footer { background: var(--surface); }
   .page-index .section > .grid:has(.project) { grid-template-columns: 1fr; }
   .page-index .section > .grid:has(.project) > .project:not(:first-child) .preview { aspect-ratio: 16/9; }
 }
+
+
+/* Nafasku.ai — HKI section (page scoped) */
+/* ==========================================
+           HKI MAIN SECTION
+           ========================================== */
+
+        .page-nafasku .hki-section {
+            margin-top: 48px;
+            margin-bottom: 48px;
+        }
+
+        .page-nafasku .hki-container {
+            padding: clamp(20px, 4vw, 36px);
+            background: var(--surface, #fffdfb);
+            border: 1px solid var(--line, #e5dcd9);
+            border-radius: 24px;
+            box-shadow: 0 16px 45px rgba(87, 65, 187, 0.08);
+            overflow: hidden;
+            position: relative;
+        }
+
+
+        /* Decorative accent */
+
+        .page-nafasku .hki-container::before {
+            content: "";
+            display: block;
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+
+            background: linear-gradient(
+                90deg,
+                #79c8f2,
+                #6c7bff,
+                #5a3ff0,
+                #f230b5
+            );
+        }
+
+
+        /* ==========================================
+           HKI HEADER
+           ========================================== */
+
+        .page-nafasku .hki-header {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            margin-bottom: 26px;
+        }
+
+        .page-nafasku .hki-icon {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+
+            width: 68px;
+            height: 68px;
+
+            border-radius: 20px;
+
+            background: linear-gradient(
+                145deg,
+                rgba(121, 200, 242, 0.18),
+                rgba(90, 63, 240, 0.14),
+                rgba(242, 48, 181, 0.10)
+            );
+
+            color: var(--accent, #5741bb);
+
+            transition:
+                transform 0.3s ease,
+                box-shadow 0.3s ease;
+        }
+
+        .page-nafasku .hki-icon:hover {
+            transform: scale(1.10) rotate(-4deg);
+
+            box-shadow:
+                0 10px 25px rgba(90, 63, 240, 0.15);
+        }
+
+        .page-nafasku .hki-icon svg {
+            width: 34px;
+            height: 34px;
+
+            stroke: currentColor;
+            stroke-width: 1.7;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+
+            fill: none;
+        }
+
+        .page-nafasku .hki-header h2 {
+            margin: 6px 0;
+            font-size: clamp(1.45rem, 3vw, 2rem);
+            line-height: 1.3;
+        }
+
+        .page-nafasku .hki-header p {
+            margin: 0;
+        }
+
+        .page-nafasku .hki-label {
+            color: var(--accent, #5741bb);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 11px;
+            font-weight: 700;
+        }
+
+
+        /* ==========================================
+           HKI DESCRIPTION
+           ========================================== */
+
+        .page-nafasku .hki-description {
+            padding-top: 24px;
+            border-top: 1px solid var(--line, #e5dcd9);
+            margin-bottom: 28px;
+        }
+
+        .page-nafasku .hki-description h3 {
+            margin-top: 0;
+            margin-bottom: 12px;
+            font-size: 1.3rem;
+        }
+
+        .page-nafasku .hki-description p {
+            line-height: 1.8;
+            max-width: 850px;
+        }
+
+
+        /* ==========================================
+           PDF DOCUMENT INFORMATION
+           ========================================== */
+
+        .page-nafasku .hki-file-info {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+
+            padding: 18px 20px;
+            margin-bottom: 18px;
+
+            background: var(--soft, #f0eaf8);
+            border: 1px solid var(--line, #e5dcd9);
+            border-radius: 14px;
+        }
+
+        .page-nafasku .hki-file-icon {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            width: 44px;
+            height: 48px;
+            flex-shrink: 0;
+
+            border-radius: 10px;
+
+            color: white;
+
+            background: linear-gradient(
+                135deg,
+                #5741bb,
+                #a82680
+            );
+        }
+
+        .page-nafasku .hki-file-icon svg {
+            width: 24px;
+            height: 24px;
+
+            fill: none;
+            stroke: currentColor;
+            stroke-width: 1.7;
+            stroke-linejoin: round;
+            stroke-linecap: round;
+        }
+
+        .page-nafasku .hki-file-info strong {
+            display: block;
+            margin-bottom: 4px;
+        }
+
+        .page-nafasku .hki-file-info small {
+            color: var(--muted, #635d6c);
+        }
+
+        .page-nafasku .hki-file-info a {
+            margin-left: auto;
+            font-size: 22px;
+            color: var(--accent, #5741bb);
+        }
+
+
+        /* ==========================================
+           PDF VIEWER
+           ========================================== */
+
+        .page-nafasku .hki-pdf-wrapper {
+            width: 100%;
+            overflow: hidden;
+
+            border-radius: 16px;
+            border: 1px solid var(--line, #e5dcd9);
+
+            background: var(--soft, #f0eaf8);
+        }
+
+        
+
+        
+
+        .page-nafasku .pdf-caption {
+            margin-top: 12px;
+            font-size: 13px;
+            color: var(--muted, #635d6c);
+            text-align: center;
+        }
+
+
+        /* ==========================================
+           ACTION BUTTONS
+           ========================================== */
+
+        .page-nafasku .hki-actions {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 14px;
+
+            margin-top: 24px;
+        }
+
+        .page-nafasku .hki-actions .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 9px;
+
+            padding: 14px 22px;
+
+            transition:
+                transform 0.25s ease,
+                box-shadow 0.25s ease;
+        }
+
+        .page-nafasku .hki-actions .btn:hover {
+            transform: translateY(-3px);
+        }
+
+        .page-nafasku .hki-actions .btn:active {
+            transform: scale(0.96);
+        }
+
+        .page-nafasku .hki-actions svg {
+            width: 18px;
+            height: 18px;
+
+            stroke: currentColor;
+            stroke-width: 1.8;
+            stroke-linejoin: round;
+            stroke-linecap: round;
+
+            fill: none;
+        }
+
+
+        /* ==========================================
+           RESPONSIVE — TABLET
+           ========================================== */
+
+        @media (max-width: 1024px) {
+
+            
+
+        }
+
+
+        /* ==========================================
+           RESPONSIVE — MOBILE
+           ========================================== */
+
+        @media (max-width: 768px) {
+
+            .page-nafasku .hki-section {
+                margin-top: 30px;
+                margin-bottom: 30px;
+            }
+
+            .page-nafasku .hki-container {
+                padding: 20px;
+                border-radius: 18px;
+            }
+
+            .page-nafasku .hki-header {
+                align-items: flex-start;
+                gap: 14px;
+            }
+
+            .page-nafasku .hki-icon {
+                width: 52px;
+                height: 52px;
+                border-radius: 14px;
+            }
+
+            .page-nafasku .hki-icon svg {
+                width: 27px;
+                height: 27px;
+            }
+
+            
+
+            .page-nafasku .hki-actions {
+                align-items: stretch;
+                flex-direction: column;
+            }
+
+            .page-nafasku .hki-actions .btn {
+                width: 100%;
+                box-sizing: border-box;
+            }
+
+        }
+
+
+        /* ==========================================
+           ACCESSIBILITY — REDUCED MOTION
+           ========================================== */
+
+        @media (prefers-reduced-motion: reduce) {
+
+            .page-nafasku .hki-icon,
+            .page-nafasku .hki-actions .btn {
+                transition: none;
+            }
+
+            .page-nafasku .hki-icon:hover,
+            .page-nafasku .hki-actions .btn:hover,
+            .page-nafasku .hki-actions .btn:active {
+                transform: none;
+            }
+
+        }
+
+/* HKI — compact PDF.js preview, light and dark themes */
+.page-nafasku #intellectual-property { scroll-margin-top: 24px; }
+.page-nafasku .hki-preview {
+    display: grid;
+    place-items: center;
+    min-height: 0;
+    padding: clamp(16px, 3vw, 30px);
+    background: var(--soft);
+}
+.page-nafasku .hki-preview #hki-status {
+    margin: 8px 0;
+    text-align: center;
+    color: var(--muted);
+}
+.page-nafasku .hki-preview-link {
+    display: grid;
+    justify-items: center;
+    gap: 14px;
+    width: min(100%, 560px);
+    color: var(--accent);
+    font-weight: 600;
+}
+.page-nafasku #hki-canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    background: #fff;
+    border-radius: 5px;
+    box-shadow: var(--shadow);
+}
+.page-nafasku .hki-actions { margin-top: 18px; }
+.page-nafasku .case-hero .btn { margin-bottom: 8px; }
