@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1672" height="941" viewBox="0 0 1672 941" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fbfeff"/>
+      <stop offset="100%" stop-color="#eef9f8"/>
+    </linearGradient>
+    <linearGradient id="tealGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2bd4c8"/>
+      <stop offset="100%" stop-color="#0b7aa8"/>
+    </linearGradient>
+    <linearGradient id="navyGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0c1d56"/>
+      <stop offset="100%" stop-color="#1b4b8e"/>
+    </linearGradient>
+    <linearGradient id="softGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#dff8f5"/>
+      <stop offset="100%" stop-color="#f7fbfc"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f3fbfc"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="16" flood-color="#8fb6c0" flood-opacity="0.18"/>
+    </filter>
+    <style>
+      .nav{font: 700 22px Inter, Arial, sans-serif; fill:#10214f}
+      .smallnav{font: 500 18px Inter, Arial, sans-serif; fill:#5a6b8d}
+      .eyebrow{font: 700 13px Inter, Arial, sans-serif; letter-spacing:6px; fill:#13305b}
+      .title{font: 800 78px Inter, Arial, sans-serif; fill:#0d2055}
+      .title2{font: 800 78px Inter, Arial, sans-serif; fill:#119c97}
+      .subtitle{font: 500 33px Inter, Arial, sans-serif; fill:#10214f}
+      .body{font: 500 22px Inter, Arial, sans-serif; fill:#203053}
+      .chip{font: 700 18px Inter, Arial, sans-serif; fill:#12395d}
+      .iconlbl{font: 700 22px Inter, Arial, sans-serif; fill:#10214f}
+      .muted{font: 500 18px Inter, Arial, sans-serif; fill:#61749a}
+      .metric{font: 800 24px Inter, Arial, sans-serif; fill:#10214f}
+      .metricSmall{font: 700 18px Inter, Arial, sans-serif; fill:#5d7191}
+      .white{fill:white}
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bgGrad)"/>
+  <path d="M1270 0H1672V120C1590 142 1550 70 1465 85C1387 99 1365 125 1270 110V0Z" fill="#10a7a0" opacity="0.9"/>
+  <path d="M0 875C120 838 175 920 301 888C408 862 488 834 607 874C734 917 838 885 951 872C1080 857 1184 922 1321 892C1460 862 1560 884 1672 860V941H0V875Z" fill="#16b6af" opacity="0.15"/>
+  <path d="M0 898C124 871 190 963 309 921C402 888 464 902 582 926C709 952 842 896 960 906C1084 916 1189 963 1324 938C1456 913 1546 953 1672 924V941H0V898Z" fill="#0c7cab" opacity="0.22"/>
+  <g transform="translate(38,25)">
+    <rect x="0" y="14" width="14" height="30" rx="4" fill="#37d4c4"/>
+    <rect x="22" y="4" width="14" height="40" rx="4" fill="#27b6b2"/>
+    <rect x="44" y="-8" width="14" height="52" rx="4" fill="#0c6f95"/>
+  </g>
+  <text x="126" y="64" class="nav">Andi I.</text>
+  <text x="282" y="64" class="smallnav">Portfolio Project</text>
+<path d="M64 153h84" stroke="#13b0ab" stroke-width="8" stroke-linecap="round"/><text x="62" y="245" class="title">Food Commodity</text><text x="62" y="345" class="title2">Price Forecasting</text><g transform="translate(66,380)"><rect width="410" height="58" rx="29" fill="#ecf8f7"/><path d="M30 22c0-7 14-11 20-4 9-2 15 11 8 18 4 8-5 18-15 14-5 5-16 2-17-7-7-1-11-10-7-16 0-6 6-10 11-9Z" stroke="#0d9e98" stroke-width="3" fill="none"/><path d="M35 24v18M43 24v18M27 32h32" stroke="#0d9e98" stroke-width="2"/><text x="68" y="38" class="chip">LSTM-Based Deep Learning</text></g><text x="66" y="495" class="body">Implementing LSTM-based deep learning for forecasting</text><text x="66" y="537" class="body">food commodity prices with high volatility in East Java</text><text x="66" y="579" class="body">Province.</text><g transform="translate(66,650)"><rect width="174" height="58" rx="29" fill="#ecf8f7"/><text x="22" y="38" class="chip">LSTM Model</text></g><g transform="translate(264,650)"><rect width="212" height="58" rx="29" fill="#ecf8f7"/><path d="M22 43 34 31 43 37 53 21" stroke="#0d9e98" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="68" y="38" class="chip">Price Forecasting</text></g><g transform="translate(500,650)"><rect width="188" height="58" rx="29" fill="#ecf8f7"/><text x="22" y="38" class="chip">High Volatility</text></g><g transform="translate(746,558)"><ellipse cx="200" cy="120" rx="160" ry="38" fill="#d8eef0"/>
+    <g filter="url(#shadow)">
+      <rect x="892" y="230" width="520" height="276.90000000000003" rx="26" fill="#213a6a"/>
+      <rect x="910" y="248" width="484" height="240.90000000000003" rx="16" fill="#f8fcfd"/>
+      <rect x="1063.6" y="514.9000000000001" width="176.8" height="12" rx="6" fill="#b1c8cf"/>
+      <path d="M868 506.90000000000003 H1436 L1392 550.9000000000001 H912 Z" fill="#b7d1d8"/>
+      <path d="M880 510.90000000000003 H1424 L1382 540.9000000000001 H922 Z" fill="#dfeef1"/>
+    </g>
+    <g transform="translate(948,300)"><rect width="390" height="180" rx="14" fill="#ffffff" stroke="#d9ebef"/><path d="M48 24V150H370" stroke="#9cb3bf" stroke-width="2"/><polyline points="48,110 100,60 160,80 215,30 275,40 335,-10 405,10 475,-30 545,0" fill="none" stroke="#0f2f69" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><polyline points="545,0 590,10 640,5 690,15 740,25" fill="none" stroke="#35d5c7" stroke-width="5" stroke-dasharray="10 8" stroke-linecap="round"/><path d="M545 0 C600 -40, 690 60, 740 80 L740 150 L545 150 Z" fill="#bff0ec" opacity="0.45"/></g><rect x="824" y="176" width="220" height="136" rx="24" fill="#ffffff" stroke="#d9ebef" filter="url(#shadow)"/><text x="880" y="220" class="iconlbl">LSTM</text><rect x="846" y="236" width="46" height="46" rx="18" stroke="#1aaea8" stroke-width="4" fill="none"/><rect x="916" y="236" width="46" height="46" rx="18" stroke="#1aaea8" stroke-width="4" fill="none"/><rect x="986" y="236" width="46" height="46" rx="18" stroke="#1aaea8" stroke-width="4" fill="none"/><path d="M892 259h24M962 259h24" stroke="#1aaea8" stroke-width="4"/><path d="M0 0"/><path d="M40 70 C30 20, 130 20, 120 70 L150 210 C155 245, 10 245, 15 210 Z" fill="#d8b183" stroke="#c29055" stroke-width="4"/><path d="M58 70 C52 35, 98 35, 102 70" stroke="#c29055" stroke-width="4" fill="none"/><ellipse cx="80" cy="92" rx="44" ry="18" fill="#f9f3df"/><ellipse cx="200" cy="188" rx="66" ry="28" fill="#ba8652"/><path d="M138 160 C155 118, 245 118, 262 160 Q240 220 200 220 Q160 220 138 160 Z" fill="#c99767"/><ellipse cx="200" cy="150" rx="52" ry="18" fill="#fff8e7"/><path d="M88 236 C 116 202, 178 218, 214 244 C 192 268, 128 260, 88 236 Z" fill="#f23a2d" stroke="#d7241f" stroke-width="3" transform="rotate(-18 148 236)"/><path d="M150 240 C 178 206, 240 222, 276 248 C 254 272, 190 264, 150 240 Z" fill="#f23a2d" stroke="#d7241f" stroke-width="3" transform="rotate(5 210 240)"/><path d="M132 224 C 160 190, 222 206, 258 232 C 236 256, 172 248, 132 224 Z" fill="#f23a2d" stroke="#d7241f" stroke-width="3" transform="rotate(-2 192 224)"/><path d="M280 208 C 254 174, 260 122, 280 112 C 298 124, 308 174, 280 208 Z" fill="#b84b74" stroke="#8f345b" stroke-width="4"/><path d="M280 110 C 274 98, 286 98, 280 82" stroke="#7a9c32" stroke-width="4" fill="none"/><path d="M338 214 C 312 180, 318 128, 338 118 C 356 130, 366 180, 338 214 Z" fill="#b84b74" stroke="#8f345b" stroke-width="4"/><path d="M338 116 C 332 104, 344 104, 338 88" stroke="#7a9c32" stroke-width="4" fill="none"/><path d="M312 228 C 286 194, 292 142, 312 132 C 330 144, 340 194, 312 228 Z" fill="#b84b74" stroke="#8f345b" stroke-width="4"/><path d="M312 130 C 306 118, 318 118, 312 102" stroke="#7a9c32" stroke-width="4" fill="none"/></g><g transform="translate(1380,260)" filter="url(#shadow)"><rect width="220" height="96" rx="22" fill="#ffffff" stroke="#d9ebef"/><text x="70" y="40" class="metricSmall">Forecast Horizon</text><text x="70" y="70" class="metric">7–30 Days</text><path d="M32 64 42 54 52 59 66 42" stroke="#0fa89f" stroke-width="4" fill="none"/><path d="M66 42 66 58 50 58" stroke="#0fa89f" stroke-width="4" fill="none"/></g><g transform="translate(1380,378)" filter="url(#shadow)"><rect width="220" height="96" rx="22" fill="#ffffff" stroke="#d9ebef"/><text x="70" y="40" class="metricSmall">Target</text><text x="70" y="70" class="metric">Commodity Prices</text><rect x="34" y="48" width="10" height="22" rx="3" fill="#15b7ad"/><rect x="48" y="36" width="10" height="34" rx="3" fill="#0f8ca3"/><rect x="62" y="25" width="10" height="45" rx="3" fill="#0c6f95"/></g><g transform="translate(1380,496)" filter="url(#shadow)"><rect width="220" height="96" rx="22" fill="#ffffff" stroke="#d9ebef"/><text x="70" y="40" class="metricSmall">Location</text><text x="70" y="70" class="metric">East Java Province</text><path d="M52 20C42 20 34 28 34 38C34 50 52 62 52 62C52 62 70 50 70 38C70 28 62 20 52 20Z" stroke="#0fa89f" stroke-width="4" fill="none"/><circle cx="52" cy="38" r="6" fill="#0fa89f"/></g></svg>

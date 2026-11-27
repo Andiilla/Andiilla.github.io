@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1672" height="941" viewBox="0 0 1672 941" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fbfeff"/>
+      <stop offset="100%" stop-color="#eef9f8"/>
+    </linearGradient>
+    <linearGradient id="tealGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2bd4c8"/>
+      <stop offset="100%" stop-color="#0b7aa8"/>
+    </linearGradient>
+    <linearGradient id="navyGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0c1d56"/>
+      <stop offset="100%" stop-color="#1b4b8e"/>
+    </linearGradient>
+    <linearGradient id="softGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#dff8f5"/>
+      <stop offset="100%" stop-color="#f7fbfc"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f3fbfc"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="16" flood-color="#8fb6c0" flood-opacity="0.18"/>
+    </filter>
+    <style>
+      .nav{font: 700 22px Inter, Arial, sans-serif; fill:#10214f}
+      .smallnav{font: 500 18px Inter, Arial, sans-serif; fill:#5a6b8d}
+      .eyebrow{font: 700 13px Inter, Arial, sans-serif; letter-spacing:6px; fill:#13305b}
+      .title{font: 800 78px Inter, Arial, sans-serif; fill:#0d2055}
+      .title2{font: 800 78px Inter, Arial, sans-serif; fill:#119c97}
+      .subtitle{font: 500 33px Inter, Arial, sans-serif; fill:#10214f}
+      .body{font: 500 22px Inter, Arial, sans-serif; fill:#203053}
+      .chip{font: 700 18px Inter, Arial, sans-serif; fill:#12395d}
+      .iconlbl{font: 700 22px Inter, Arial, sans-serif; fill:#10214f}
+      .muted{font: 500 18px Inter, Arial, sans-serif; fill:#61749a}
+      .metric{font: 800 24px Inter, Arial, sans-serif; fill:#10214f}
+      .metricSmall{font: 700 18px Inter, Arial, sans-serif; fill:#5d7191}
+      .white{fill:white}
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bgGrad)"/>
+  <path d="M1270 0H1672V120C1590 142 1550 70 1465 85C1387 99 1365 125 1270 110V0Z" fill="#10a7a0" opacity="0.9"/>
+  <path d="M0 875C120 838 175 920 301 888C408 862 488 834 607 874C734 917 838 885 951 872C1080 857 1184 922 1321 892C1460 862 1560 884 1672 860V941H0V875Z" fill="#16b6af" opacity="0.15"/>
+  <path d="M0 898C124 871 190 963 309 921C402 888 464 902 582 926C709 952 842 896 960 906C1084 916 1189 963 1324 938C1456 913 1546 953 1672 924V941H0V898Z" fill="#0c7cab" opacity="0.22"/>
+  <g transform="translate(38,25)">
+    <rect x="0" y="14" width="14" height="30" rx="4" fill="#37d4c4"/>
+    <rect x="22" y="4" width="14" height="40" rx="4" fill="#27b6b2"/>
+    <rect x="44" y="-8" width="14" height="52" rx="4" fill="#0c6f95"/>
+  </g>
+  <text x="126" y="64" class="nav">Andi I.</text>
+  <text x="282" y="64" class="smallnav">Portfolio Project</text>
+<text x="66" y="168" class="title">Nafasku.</text><text x="510" y="168" class="title2">ai</text><text x="66" y="222" class="subtitle">Air Pollution Monitoring &amp; Forecasting</text><path d="M64 318h68" stroke="#12b0aa" stroke-width="6" stroke-linecap="round"/><text x="66" y="344" class="body">A data-driven system to monitor PM2.5 air quality</text><text x="66" y="390" class="body">across Indonesia and forecast respiratory</text><text x="66" y="436" class="body">health risks using statistical and</text><text x="66" y="482" class="body">machine learning models.</text><g transform="translate(66,652)"><rect width="242" height="58" rx="29" fill="#ecf8f7"/><text x="22" y="38" class="chip">PM2.5 Monitoring</text></g><g transform="translate(324,652)"><rect width="196" height="58" rx="29" fill="#ecf8f7"/><text x="22" y="38" class="chip">Forecasting</text></g><g transform="translate(536,652)"><rect width="182" height="58" rx="29" fill="#ecf8f7"/><path d="M37 15 52 22V34c0 11-7 16-15 21-8-5-15-10-15-21V22L37 15Z" stroke="#0d9e98" stroke-width="3" fill="none"/><path d="M37 25v17M28.5 33h17" stroke="#0d9e98" stroke-width="3"/><text x="68" y="38" class="chip">Health Risk</text></g><g transform="translate(60,110)"><rect width="112" height="112" rx="28" fill="#e7f8f6"/><path d="M34 70c-6-29 18-48 33-38 8-12 32-10 37 9 12 2 18 14 14 25-5 16-22 14-29 10-4-8-9-14-16-18-8 2-16 10-19 21-6 7-15 7-20-9Z" stroke="#1b5a6d" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M52 78c14-18 32-30 47-36" stroke="#1b5a6d" stroke-width="6" stroke-linecap="round"/></g>
+    <g filter="url(#shadow)">
+      <rect x="820" y="160" width="700" height="366.6" rx="26" fill="#213a6a"/>
+      <rect x="838" y="178" width="664" height="330.6" rx="16" fill="#f8fcfd"/>
+      <rect x="1051.0" y="534.6" width="238.00000000000003" height="12" rx="6" fill="#b1c8cf"/>
+      <path d="M796 526.6 H1544 L1500 570.6 H840 Z" fill="#b7d1d8"/>
+      <path d="M808 530.6 H1532 L1490 560.6 H850 Z" fill="#dfeef1"/>
+    </g>
+    <g transform="translate(850,190)"><rect width="180" height="360" rx="18" fill="url(#navyGrad)"/><text x="44" y="50" class="white" style="font:700 20px Inter,Arial,sans-serif;">Nafasku.ai</text><rect x="22" y="78" width="136" height="52" rx="14" fill="#11c6b4"/><text x="58" y="112" class="white" style="font:700 18px Inter,Arial,sans-serif;">Dashboard</text><text x="58" y="172" class="white" style="font:500 17px Inter,Arial,sans-serif;">Air Quality</text><text x="58" y="226" class="white" style="font:500 17px Inter,Arial,sans-serif;">Forecasting</text><text x="58" y="280" class="white" style="font:500 17px Inter,Arial,sans-serif;">Health Risk</text><text x="58" y="334" class="white" style="font:500 17px Inter,Arial,sans-serif;">Data Explorer</text></g><g transform="translate(1050,200)"><rect width="430" height="140" rx="20" fill="#ffffff" stroke="#d9ebef"/><text x="24" y="36" class="iconlbl">PM2.5 in Indonesia</text><g transform="translate(32,54) scale(0.35)"><path d="M0,70 28,44 84,52 114,30 144,35 138,58 110,82 94,92 70,88 48,76 28,84 8,80Z" fill="#37d7ca" stroke="#ffffff" stroke-width="2"/><path d="M160,120 278,108 325,120 332,138 294,148 240,146 198,142 170,136Z" fill="#1fbea7" stroke="#ffffff" stroke-width="2"/><path d="M330,58 394,28 468,50 452,110 390,112 342,88Z" fill="#66e2da" stroke="#ffffff" stroke-width="2"/><path d="M474,56 538,48 552,58 574,48 610,74 592,92 602,126 566,120 552,104 520,96 504,74Z" fill="#18b8be" stroke="#ffffff" stroke-width="2"/><path d="M612,122 734,112 756,132 724,144 692,138 660,146 626,140Z" fill="#2ccdcc" stroke="#ffffff" stroke-width="2"/><path d="M780,58 910,48 980,76 978,142 902,160 820,146 780,122Z" fill="#0c7fb1" stroke="#ffffff" stroke-width="2"/><path d="M734,74 768,78 774,88 752,96 736,88Z" fill="#49d8cf" stroke="#ffffff" stroke-width="2"/><path d="M704,66 726,60 734,70 718,80 704,74Z" fill="#4ad4dc" stroke="#ffffff" stroke-width="2"/><g transform="translate(255,132)"><circle r="34" fill="#ff4b56" opacity="0.12"/><circle r="22" fill="#ff4b56" opacity="0.16"/><circle r="12" fill="#ff4b56" opacity="0.22"/><circle r="7" fill="#ff4b56"/></g><g transform="translate(520,94)"><circle r="34" fill="#ff4b56" opacity="0.12"/><circle r="22" fill="#ff4b56" opacity="0.16"/><circle r="12" fill="#ff4b56" opacity="0.22"/><circle r="7" fill="#ff4b56"/></g><g transform="translate(620,138)"><circle r="34" fill="#ff4b56" opacity="0.12"/><circle r="22" fill="#ff4b56" opacity="0.16"/><circle r="12" fill="#ff4b56" opacity="0.22"/><circle r="7" fill="#ff4b56"/></g><g transform="translate(922,126)"><circle r="34" fill="#ff4b56" opacity="0.12"/><circle r="22" fill="#ff4b56" opacity="0.16"/><circle r="12" fill="#ff4b56" opacity="0.22"/><circle r="7" fill="#ff4b56"/></g></g></g><g transform="translate(1050,360)"><rect width="430" height="180" rx="14" fill="#ffffff" stroke="#d9ebef"/><path d="M48 24V150H410" stroke="#9cb3bf" stroke-width="2"/><polyline points="48,110 100,60 160,80 215,30 275,40 335,-10 405,10 475,-30 545,0" fill="none" stroke="#0f2f69" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><polyline points="545,0 590,10 640,5 690,15 740,25" fill="none" stroke="#35d5c7" stroke-width="5" stroke-dasharray="10 8" stroke-linecap="round"/><path d="M545 0 C600 -40, 690 60, 740 80 L740 150 L545 150 Z" fill="#bff0ec" opacity="0.45"/></g>
+    <g transform="translate(1332,200)" filter="url(#shadow)">
+      <rect width="280" height="230" rx="24" fill="url(#cardGrad)" stroke="#d8edf0"/>
+      <text x="28" y="44" class="iconlbl">Respiratory Risk</text>
+      <circle cx="110" cy="120" r="56" stroke="#dff4f2" stroke-width="24" fill="none"/>
+      <path d="M110 64 A56 56 0 1 1 58 142" stroke="url(#tealGrad)" stroke-width="24" fill="none" stroke-linecap="round"/>
+      <text x="84" y="115" class="metric">37.6%</text>
+      <text x="95" y="146" class="metricSmall">High</text>
+      <circle cx="214" cy="100" r="6" fill="#12b7ab"/><text x="228" y="106" class="muted">High (≥ 35%)</text>
+      <circle cx="214" cy="132" r="6" fill="#6fdcca"/><text x="228" y="138" class="muted">Moderate</text>
+      <circle cx="214" cy="164" r="6" fill="#c4efe9"/><text x="228" y="170" class="muted">Low</text>
+    </g>
+    <g transform="translate(1332,438)" filter="url(#shadow)"><rect width="180" height="102" rx="24" fill="url(#cardGrad)" stroke="#d8edf0"/><text x="30" y="45" class="iconlbl">Current PM2.5</text><text x="30" y="82" class="body">32.8 µg/m³</text></g><g transform="translate(1332,554)" filter="url(#shadow)"><rect width="180" height="102" rx="24" fill="url(#cardGrad)" stroke="#d8edf0"/><text x="30" y="45" class="iconlbl">Locations</text><text x="30" y="82" class="body">13</text></g></svg>

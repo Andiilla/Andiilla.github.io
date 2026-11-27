@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1672" height="941" viewBox="0 0 1672 941" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fbfeff"/>
+      <stop offset="100%" stop-color="#eef9f8"/>
+    </linearGradient>
+    <linearGradient id="tealGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2bd4c8"/>
+      <stop offset="100%" stop-color="#0b7aa8"/>
+    </linearGradient>
+    <linearGradient id="navyGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0c1d56"/>
+      <stop offset="100%" stop-color="#1b4b8e"/>
+    </linearGradient>
+    <linearGradient id="softGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#dff8f5"/>
+      <stop offset="100%" stop-color="#f7fbfc"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f3fbfc"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="16" flood-color="#8fb6c0" flood-opacity="0.18"/>
+    </filter>
+    <style>
+      .nav{font: 700 22px Inter, Arial, sans-serif; fill:#10214f}
+      .smallnav{font: 500 18px Inter, Arial, sans-serif; fill:#5a6b8d}
+      .eyebrow{font: 700 13px Inter, Arial, sans-serif; letter-spacing:6px; fill:#13305b}
+      .title{font: 800 78px Inter, Arial, sans-serif; fill:#0d2055}
+      .title2{font: 800 78px Inter, Arial, sans-serif; fill:#119c97}
+      .subtitle{font: 500 33px Inter, Arial, sans-serif; fill:#10214f}
+      .body{font: 500 22px Inter, Arial, sans-serif; fill:#203053}
+      .chip{font: 700 18px Inter, Arial, sans-serif; fill:#12395d}
+      .iconlbl{font: 700 22px Inter, Arial, sans-serif; fill:#10214f}
+      .muted{font: 500 18px Inter, Arial, sans-serif; fill:#61749a}
+      .metric{font: 800 24px Inter, Arial, sans-serif; fill:#10214f}
+      .metricSmall{font: 700 18px Inter, Arial, sans-serif; fill:#5d7191}
+      .white{fill:white}
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bgGrad)"/>
+  <path d="M1270 0H1672V120C1590 142 1550 70 1465 85C1387 99 1365 125 1270 110V0Z" fill="#10a7a0" opacity="0.9"/>
+  <path d="M0 875C120 838 175 920 301 888C408 862 488 834 607 874C734 917 838 885 951 872C1080 857 1184 922 1321 892C1460 862 1560 884 1672 860V941H0V875Z" fill="#16b6af" opacity="0.15"/>
+  <path d="M0 898C124 871 190 963 309 921C402 888 464 902 582 926C709 952 842 896 960 906C1084 916 1189 963 1324 938C1456 913 1546 953 1672 924V941H0V898Z" fill="#0c7cab" opacity="0.22"/>
+  <g transform="translate(38,25)">
+    <rect x="0" y="14" width="14" height="30" rx="4" fill="#37d4c4"/>
+    <rect x="22" y="4" width="14" height="40" rx="4" fill="#27b6b2"/>
+    <rect x="44" y="-8" width="14" height="52" rx="4" fill="#0c6f95"/>
+  </g>
+  <text x="126" y="64" class="nav">Andi I.</text>
+  <text x="282" y="64" class="smallnav">Portfolio Project</text>
+<path d="M64 153h84" stroke="#13b0ab" stroke-width="8" stroke-linecap="round"/><text x="62" y="245" class="title">Stock Index</text><text x="62" y="345" class="title2">Forecasting</text><text x="66" y="430" class="subtitle">ARIMA · LSTM · Hybrid ARIMA–LSTM</text><g transform="translate(66,540)"><rect width="178" height="58" rx="29" fill="#ecf8f7"/><text x="22" y="38" class="chip">ARIMA</text></g><g transform="translate(268,540)"><rect width="178" height="58" rx="29" fill="#ecf8f7"/><text x="22" y="38" class="chip">LSTM</text></g><g transform="translate(470,540)"><rect width="240" height="58" rx="29" fill="#ecf8f7"/><path d="M20 21 36 13 52 21 36 29 20 21Z" stroke="#0d9e98" stroke-width="3" fill="none"/><path d="M20 30 36 38 52 30" stroke="#0d9e98" stroke-width="3" fill="none"/><path d="M20 39 36 47 52 39" stroke="#0d9e98" stroke-width="3" fill="none"/><text x="68" y="38" class="chip">Hybrid ARIMA-LSTM</text></g><line x1="980" y1="40" x2="980" y2="100" stroke="#7bcfcb" stroke-width="3" opacity="0.55"/><rect x="970" y="60" width="20" height="40" fill="#6ecfcb" opacity="0.7"/><line x1="1008" y1="57" x2="1008" y2="137" stroke="#7bcfcb" stroke-width="3" opacity="0.55"/><rect x="998" y="77" width="20" height="60" fill="#6ecfcb" opacity="0.7"/><line x1="1036" y1="74" x2="1036" y2="174" stroke="#7bcfcb" stroke-width="3" opacity="0.55"/><rect x="1026" y="94" width="20" height="80" fill="#6ecfcb" opacity="0.7"/><line x1="1064" y1="91" x2="1064" y2="211" stroke="#7bcfcb" stroke-width="3" opacity="0.55"/><rect x="1054" y="111" width="20" height="100" fill="#6ecfcb" opacity="0.7"/><line x1="1092" y1="108" x2="1092" y2="248" stroke="#7bcfcb" stroke-width="3" opacity="0.55"/><rect x="1082" y="128" width="20" height="120" fill="#6ecfcb" opacity="0.7"/><line x1="1120" y1="125" x2="1120" y2="285" stroke="#7bcfcb" stroke-width="3" opacity="0.55"/><rect x="1110" y="145" width="20" height="140" fill="#6ecfcb" opacity="0.7"/><line x1="1148" y1="142" x2="1148" y2="202" stroke="#7bcfcb" stroke-width="3" opacity="0.55"/><rect x="1138" y="162" width="20" height="40" fill="#6ecfcb" opacity="0.7"/><line x1="1176" y1="159" x2="1176" y2="239" stroke="#7bcfcb" stroke-width="3" opacity="0.55"/><rect x="1166" y="179" width="20" height="60" fill="#6ecfcb" opacity="0.7"/><line x1="1204" y1="56" x2="1204" y2="156" stroke="#7bcfcb" stroke-width="3" opacity="0.55"/><rect x="1194" y="76" width="20" height="80" fill="#6ecfcb" opacity="0.7"/><line x1="1232" y1="73" x2="1232" y2="193" stroke="#7bcfcb" stroke-width="3" opacity="0.55"/><rect x="1222" y="93" width="20" height="100" fill="#6ecfcb" opacity="0.7"/><line x1="1260" y1="90" x2="1260" y2="230" stroke="#7bcfcb" stroke-width="3" opacity="0.55"/><rect x="1250" y="110" width="20" height="120" fill="#6ecfcb" opacity="0.7"/><line x1="1288" y1="107" x2="1288" y2="267" stroke="#7bcfcb" stroke-width="3" opacity="0.55"/><rect x="1278" y="127" width="20" height="140" fill="#6ecfcb" opacity="0.7"/><line x1="1316" y1="124" x2="1316" y2="184" stroke="#7bcfcb" stroke-width="3" opacity="0.55"/><rect x="1306" y="144" width="20" height="40" fill="#6ecfcb" opacity="0.7"/><line x1="1344" y1="141" x2="1344" y2="221" stroke="#7bcfcb" stroke-width="3" opacity="0.55"/><rect x="1334" y="161" width="20" height="60" fill="#6ecfcb" opacity="0.7"/><line x1="1372" y1="158" x2="1372" y2="258" stroke="#7bcfcb" stroke-width="3" opacity="0.55"/><rect x="1362" y="178" width="20" height="80" fill="#6ecfcb" opacity="0.7"/><line x1="1400" y1="55" x2="1400" y2="175" stroke="#7bcfcb" stroke-width="3" opacity="0.55"/><rect x="1390" y="75" width="20" height="100" fill="#6ecfcb" opacity="0.7"/><line x1="1428" y1="72" x2="1428" y2="212" stroke="#7bcfcb" stroke-width="3" opacity="0.55"/><rect x="1418" y="92" width="20" height="120" fill="#6ecfcb" opacity="0.7"/><line x1="1456" y1="89" x2="1456" y2="249" stroke="#7bcfcb" stroke-width="3" opacity="0.55"/><rect x="1446" y="109" width="20" height="140" fill="#6ecfcb" opacity="0.7"/><line x1="1484" y1="106" x2="1484" y2="166" stroke="#7bcfcb" stroke-width="3" opacity="0.55"/><rect x="1474" y="126" width="20" height="40" fill="#6ecfcb" opacity="0.7"/><line x1="1512" y1="123" x2="1512" y2="203" stroke="#7bcfcb" stroke-width="3" opacity="0.55"/><rect x="1502" y="143" width="20" height="60" fill="#6ecfcb" opacity="0.7"/>
+    <g filter="url(#shadow)">
+      <rect x="780" y="155" width="760" height="390.0" rx="26" fill="#213a6a"/>
+      <rect x="798" y="173" width="724" height="354.0" rx="16" fill="#f8fcfd"/>
+      <rect x="1030.8" y="553.0" width="258.40000000000003" height="12" rx="6" fill="#b1c8cf"/>
+      <path d="M756 545.0 H1564 L1520 589.0 H800 Z" fill="#b7d1d8"/>
+      <path d="M768 549.0 H1552 L1510 579.0 H810 Z" fill="#dfeef1"/>
+    </g>
+    <g transform="translate(840,244)"><rect width="610" height="250" rx="14" fill="#ffffff" stroke="#d9ebef"/><path d="M48 24V220H590" stroke="#9cb3bf" stroke-width="2"/><polyline points="48,180 100,130 160,150 215,100 275,110 335,60 405,80 475,40 545,70" fill="none" stroke="#0f2f69" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><polyline points="545,70 590,80 640,75 690,85 740,95" fill="none" stroke="#35d5c7" stroke-width="5" stroke-dasharray="10 8" stroke-linecap="round"/><polyline points="545,70 590,72 640,80 690,90 740,105" fill="none" stroke="#41c0ff" stroke-width="4" stroke-dasharray="10 8" stroke-linecap="round"/><polyline points="545,70 590,68 640,90 690,100 740,130" fill="none" stroke="#1fa85c" stroke-width="4" stroke-dasharray="10 8" stroke-linecap="round"/><path d="M545 70 C600 30, 690 130, 740 150 L740 220 L545 220 Z" fill="#bff0ec" opacity="0.45"/><text x="82" y="242" class="muted">Jan</text><text x="192" y="242" class="muted">Feb</text><text x="302" y="242" class="muted">Mar</text><text x="412" y="242" class="muted">Apr</text><text x="522" y="242" class="muted">May</text><text x="632" y="242" class="muted">Jun</text></g><g transform="translate(895,185)"><circle cx="0" cy="0" r="6" fill="#102d66"/><text x="18" y="6" class="metricSmall">Actual</text><circle cx="122" cy="0" r="6" fill="#35d5c7"/><text x="140" y="6" class="metricSmall">ARIMA</text><circle cx="250" cy="0" r="6" fill="#41c0ff"/><text x="268" y="6" class="metricSmall">LSTM</text><circle cx="360" cy="0" r="6" fill="#1fa85c"/><text x="378" y="6" class="metricSmall">Hybrid</text></g><g transform="translate(820,680)" filter="url(#shadow)"><rect width="210" height="100" rx="24" fill="#ffffff" stroke="#d9ebef"/><text x="92" y="52" class="metric">RMSE</text><text x="92" y="80" class="metric" style="font-size:22px">52.31</text><circle cx="48" cy="50" r="22" stroke="#14b9af" stroke-width="4" fill="none"/><path d="M48 50 60 38" stroke="#14b9af" stroke-width="4"/><circle cx="62" cy="36" r="6" fill="#14b9af"/></g><g transform="translate(1040,680)" filter="url(#shadow)"><rect width="210" height="100" rx="24" fill="#ffffff" stroke="#d9ebef"/><text x="92" y="52" class="metric">MAE</text><text x="92" y="80" class="metric" style="font-size:22px">34.76</text><rect x="34" y="58" width="16" height="18" rx="3" fill="#18c0b0"/><rect x="56" y="42" width="16" height="34" rx="3" fill="#11a9a4"/><rect x="78" y="26" width="16" height="50" rx="3" fill="#0d6f95"/></g><g transform="translate(1250,680)" filter="url(#shadow)"><rect width="210" height="100" rx="24" fill="#ffffff" stroke="#d9ebef"/><text x="92" y="52" class="metric">MAPE</text><text x="92" y="80" class="metric" style="font-size:22px">0.82%</text><circle cx="58" cy="50" r="22" stroke="#14b9af" stroke-width="4" fill="none"/><text x="47" y="59" style="font:800 24px Inter,Arial,sans-serif; fill:#14b9af">%</text></g></svg>
